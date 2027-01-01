@@ -3,15 +3,6 @@
     {
       "total": 1,
       "author": {
-        "login": "KevinMX",
-        "id": 17025286,
-        "avatar_url": "https://avatars.githubusercontent.com/u/17025286?v=4",
-        "html_url": "https://github.com/KevinMX"
-      }
-    },
-    {
-      "total": 1,
-      "author": {
         "login": "alapha23",
         "id": 23239892,
         "avatar_url": "https://avatars.githubusercontent.com/u/23239892?v=4",
@@ -19,7 +10,25 @@
       }
     },
     {
+      "total": 1,
+      "author": {
+        "login": "KevinMX",
+        "id": 17025286,
+        "avatar_url": "https://avatars.githubusercontent.com/u/17025286?v=4",
+        "html_url": "https://github.com/KevinMX"
+      }
+    },
+    {
       "total": 2,
+      "author": {
+        "login": "pzhlkj6612",
+        "id": 29089388,
+        "avatar_url": "https://avatars.githubusercontent.com/u/29089388?v=4",
+        "html_url": "https://github.com/pzhlkj6612"
+      }
+    },
+    {
+      "total": 3,
       "author": {
         "login": "Glavo",
         "id": 20694662,
@@ -30,10 +39,19 @@
     {
       "total": 4,
       "author": {
-        "login": "shenghailing00-stack",
-        "id": 256837162,
-        "avatar_url": "https://avatars.githubusercontent.com/u/256837162?v=4",
-        "html_url": "https://github.com/shenghailing00-stack"
+        "login": "lazyparser",
+        "id": 1802104,
+        "avatar_url": "https://avatars.githubusercontent.com/u/1802104?v=4",
+        "html_url": "https://github.com/lazyparser"
+      }
+    },
+    {
+      "total": 4,
+      "author": {
+        "login": "NX-lite",
+        "id": 281237347,
+        "avatar_url": "https://avatars.githubusercontent.com/u/281237347?v=4",
+        "html_url": "https://github.com/NX-lite"
       }
     },
     {
@@ -48,10 +66,10 @@
     {
       "total": 4,
       "author": {
-        "login": "lazyparser",
-        "id": 1802104,
-        "avatar_url": "https://avatars.githubusercontent.com/u/1802104?v=4",
-        "html_url": "https://github.com/lazyparser"
+        "login": "shenghailing00-stack",
+        "id": 256837162,
+        "avatar_url": "https://avatars.githubusercontent.com/u/256837162?v=4",
+        "html_url": "https://github.com/shenghailing00-stack"
       }
     },
     {
@@ -82,21 +100,21 @@
       }
     },
     {
-      "total": 15,
-      "author": {
-        "login": "xijing21",
-        "id": 84754181,
-        "avatar_url": "https://avatars.githubusercontent.com/u/84754181?v=4",
-        "html_url": "https://github.com/xijing21"
-      }
-    },
-    {
       "total": 17,
       "author": {
         "login": "JoannaWu84",
         "id": 132031800,
         "avatar_url": "https://avatars.githubusercontent.com/u/132031800?v=4",
         "html_url": "https://github.com/JoannaWu84"
+      }
+    },
+    {
+      "total": 22,
+      "author": {
+        "login": "xijing21",
+        "id": 84754181,
+        "avatar_url": "https://avatars.githubusercontent.com/u/84754181?v=4",
+        "html_url": "https://github.com/xijing21"
       }
     },
     {
@@ -109,7 +127,7 @@
       }
     },
     {
-      "total": 62,
+      "total": 67,
       "author": {
         "login": "a1gorhythm7",
         "id": 198067605,
@@ -127,7 +145,7 @@
       }
     },
     {
-      "total": 364,
+      "total": 571,
       "author": {
         "login": "weilinfox",
         "id": 54651938,
@@ -137,7 +155,7 @@
     }
   ],
   "ruyisdk_org_data": {
-    "generatedAt": "2026-06-25T20:55:32.400Z",
+    "generatedAt": "2026-12-31T23:58:13.217Z",
     "source": "https://api.github.com/repos/ruyisdk/ruyisdk-website/stats/contributors"
   }
 }
